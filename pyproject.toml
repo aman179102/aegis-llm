@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegis-llm"
+version = "0.1.0"
+description = "Enterprise AI LLM Firewall, Real-Time PII/Secret Redactor & Per-Tenant Cost Control Proxy"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Aman Kumar", email = "amankk179102@gmail.com" }]
+keywords = ["llm", "ai-security", "firewall", "pii-redaction", "openai-proxy", "cost-control"]
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.32.0",
+  "httpx>=0.27.0",
+  "pydantic>=2.9.0",
+]
+
+[project.urls]
+Homepage = "https://aman179102.netlify.app/"
+Repository = "https://github.com/aman179102/aegis-llm"
+
+[project.scripts]
+aegis-llm = "aegis_llm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aegis_llm*"]
