@@ -1,6 +1,7 @@
 services:
   aegis-llm:
     build: .
+    restart: unless-stopped
     ports:
       - "8080:8080"
     environment:
@@ -10,9 +11,16 @@ services:
       AEGIS_INJECTION_MODE: ${AEGIS_INJECTION_MODE:-block}
       AEGIS_REDACT_PII: ${AEGIS_REDACT_PII:-1}
       AEGIS_DEFAULT_BUDGET_USD: ${AEGIS_DEFAULT_BUDGET_USD:-25.0}
+      AEGIS_TIMEOUT_S: ${AEGIS_TIMEOUT_S:-60.0}
       AEGIS_DB_PATH: /data/aegis_ledger.db
     volumes:
       - aegis_data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
 
 volumes:
   aegis_data:

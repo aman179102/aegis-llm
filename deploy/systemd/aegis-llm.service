@@ -1,0 +1,35 @@
+[Unit]
+Description=AegisLLM Enterprise AI Firewall, PII Redactor & Cost Control Proxy
+Documentation=https://github.com/aman179102/aegis-llm
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=aegis
+Group=aegis
+WorkingDirectory=/opt/aegis-llm
+# Optional environment overrides for Oracle Linux / Ubuntu VM deployments
+EnvironmentFile=-/etc/aegis-llm/aegis-llm.env
+Environment=PYTHONUNBUFFERED=1
+Environment=AEGIS_DB_PATH=/var/lib/aegis-llm/aegis_ledger.db
+ExecStart=/opt/aegis-llm/.venv/bin/aegis-llm serve --host 127.0.0.1 --port 8080
+Restart=always
+RestartSec=5
+TimeoutStopSec=15
+LimitNOFILE=65536
+
+# Security hardening (compatible with Oracle Linux 8/9 and Ubuntu 22.04/24.04)
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=aegis-llm
+ReadWritePaths=/var/lib/aegis-llm
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=aegis-llm
+
+[Install]
+WantedBy=multi-user.target

@@ -61,3 +61,6 @@ class Settings:
     request_timeout_s: float = field(
         default_factory=lambda: float(os.getenv("AEGIS_TIMEOUT_S", "60.0"))
     )
+    rpm_limit: int = field(
+        default_factory=lambda: int(os.getenv("AEGIS_RPM_LIMIT", "60"))
+    )
