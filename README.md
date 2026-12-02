@@ -1,8 +1,10 @@
 # AegisLLM — Enterprise AI LLM Firewall, PII Redactor & Cost Control Proxy
 
+[![CI](https://github.com/aman179102/aegis-llm/actions/workflows/ci.yml/badge.svg)](https://github.com/aman179102/aegis-llm/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aman179102/aegis-llm?color=22c55e)](https://github.com/aman179102/aegis-llm/releases)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![OpenAI Compatible](https://img.shields.io/badge/OpenAI-Compatible-412991?logo=openai&logoColor=white)](#drop-in-client-usage-python-openai-sdk)
+[![OpenAI Compatible](https://img.shields.io/badge/OpenAI-Compatible-412991?logo=openai&logoColor=white)](#4-drop-in-client-usage-python-openai-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](pyproject.toml)
 
 **AegisLLM** is an OpenAI-compatible reverse proxy, deterministic PII/secret redactor, prompt-injection firewall, and per-tenant cost & rate-limit gateway built by **[Aman Kumar (`@aman179102`)](https://aman179102.netlify.app/)**.
@@ -11,7 +13,11 @@ Drop it in front of **OpenAI, Gemini (OpenAI-compat), Anthropic/OpenRouter, Groq
 
 ---
 
-## Live Observability Dashboard
+## Live Demo & Observability Dashboard
+
+![AegisLLM Live Demo](assets/demo.gif)
+
+> Full HD recording: [assets/demo.mp4](assets/demo.mp4) · Also attached to the [v0.1.0 GitHub Release](https://github.com/aman179102/aegis-llm/releases/tag/v0.1.0).
 
 ![AegisLLM Live Observability Dashboard](assets/dashboard.png)
 
