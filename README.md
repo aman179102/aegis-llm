@@ -6,7 +6,12 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![OpenAI Compatible](https://img.shields.io/badge/OpenAI-Compatible-412991?logo=openai&logoColor=white)](#4-drop-in-client-usage-python-openai-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](pyproject.toml)
-[![Featured on Origin Tech](https://origintech.live/badge.svg)](https://origintech.live/products/aegisllm?o=0fb17c1)
+
+<p align="center">
+  <a href="https://origintech.live/products/aegisllm?o=0fb17c1">
+    <img src="https://origintech.live/badge.svg" alt="Featured on Origin Tech" height="38" />
+  </a>
+</p>
 
 **AegisLLM** is an OpenAI-compatible reverse proxy, deterministic PII/secret redactor, prompt-injection firewall, and per-tenant cost & rate-limit gateway built by **[Aman Kumar (`@aman179102`)](https://aman179102.netlify.app/)**.
 
