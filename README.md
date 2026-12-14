@@ -8,9 +8,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](pyproject.toml)
 
 <p align="center">
+  <br />
   <a href="https://origintech.live/products/aegisllm?o=0fb17c1">
-    <img src="https://origintech.live/badge.svg" alt="Featured on Origin Tech" height="38" />
+    <img src="https://origintech.live/badge.svg" alt="Featured on Origin Tech" height="44" />
   </a>
+  <br />
 </p>
 
 **AegisLLM** is an OpenAI-compatible reverse proxy, deterministic PII/secret redactor, prompt-injection firewall, and per-tenant cost & rate-limit gateway built by **[Aman Kumar (`@aman179102`)](https://aman179102.netlify.app/)**.
