@@ -10,7 +10,7 @@
 <p align="center">
   <br />
   <a href="https://origintech.live/products/aegisllm?o=0fb17c1">
-    <img src="https://origintech.live/badge.svg" alt="Featured on Origin Tech" height="44" />
+    <img src="https://origintech.live/badge.svg" alt="Featured on Origin Tech" width="260" />
   </a>
   <br />
 </p>
