@@ -155,6 +155,13 @@ docker compose up --build
 - [SECURITY.md](SECURITY.md) — Threat model, redaction guarantees & vulnerability disclosure
 - [COMPLIANCE.md](COMPLIANCE.md) — GDPR, India DPDP Act & SOC 2 audit-logging mapping
 
+## Known Limitations
+
+- **Rule-based detection boundaries:** PII/secret redaction and prompt-injection checks (`INJ-001..005`) rely on deterministic regex and Luhn validation, so obfuscated encodings (e.g., base64/hex-encoded secrets, novel paraphrased jailbreaks, or image/audio payloads) can evade detection.
+- **No semantic NER redaction:** Unstructured personal details without clear format patterns (such as free-text names, street addresses, or proprietary business context) are not automatically stripped.
+- **Single-node SQLite ledger:** Per-tenant USD budgets and audit logs use a local SQLite database; multi-replica production deployments should move ledger state to a shared database (e.g., PostgreSQL) and rate limiting to Redis.
+- **Outbound-only inspection:** Safeguards execute on inbound request prompts prior to upstream dispatch; response-side leakage filtering and tool-call output sanitization are planned follow-ups.
+
 ---
 
 ## Author
